@@ -33,6 +33,7 @@
 </div>
 <h2 style="margin-top:48px">Platform</h2>
 <div class="grid">
+<div class="card"><div class="kicker">Large systems</div><h3>Linear-scaling SCF</h3><p>The SCF density matrix can be obtained without diagonalizing the Fock matrix, by trace-resetting purification (TRS4), and the exchange matrix with the chain-of-spheres approximation (COSX) screened so that its cost grows linearly with the size of extended molecules.</p></div>
 <div class="card"><div class="kicker">Integrals</div><h3>DF, CD and four-index integrals</h3><p>Electron repulsion integrals with density fitting (the default, which keeps memory and disk use low for large molecules), Cholesky decomposition, or as conventional four-index integrals, in memory or integral-direct.</p></div>
 <div class="card"><div class="kicker">Parallel computing</div><h3>OpenMP and MPI</h3><p>Shared-memory parallelism with OpenMP within a node, and MPI across nodes, for example to distribute the fragments of a fragmentation computation.</p></div>
 <div class="card"><div class="kicker">GPU codes</div><h3>NVIDIA GPUs with CUDA</h3><p>The Coulomb and exchange builds of the SCF, DLPNO-CCSD(T) energies, and coupled-cluster gradients run on graphics processing units (GPUs); each stage can be switched to the GPU on its own.</p></div>
