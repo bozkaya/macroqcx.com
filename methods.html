@@ -27,17 +27,20 @@
 <tr><td>QDPT2</td><td>RHF, ROHF</td><td>&mdash;</td></tr>
 <tr><td>DLPNO-MP2</td><td>RHF, UHF</td><td>RHF, UHF</td></tr>
 <tr><td>DLPNO-CCSD, DLPNO-CCSD(T)</td><td>RHF, UHF</td><td>RHF</td></tr>
-<tr><td>MP2-F12</td><td>RHF</td><td>RHF</td></tr>
-<tr><td>DLPNO-MP2-F12, DLPNO-CCSD(T)-F12</td><td>RHF</td><td>&mdash;</td></tr>
+<tr><td>MP2-F12 <span class="tag planned">in development</span></td><td>RHF</td><td>RHF</td></tr>
+<tr><td>DLPNO-MP2-F12, DLPNO-CCSD(T)-F12 <span class="tag planned">in development</span></td><td>RHF</td><td>&mdash;</td></tr>
 <tr><td>EOM-CCSD, EOM-CCD, EOM-OCCD</td><td>RHF, UHF</td><td>&mdash;</td></tr>
 <tr><td>CIS, TDA, TD-DFT</td><td>RHF/RKS, UHF/UKS</td><td>&mdash;</td></tr>
 <tr><td>CASSCF, CASPT2</td><td>RHF or ROHF orbitals</td><td>&mdash;</td></tr>
 <tr><td>CAS-CI, FCI</td><td>UHF, ROHF</td><td>&mdash;</td></tr>
 <tr><td>MNDO, AM1, PM3, PM6, PM7</td><td>&#10003;</td><td>&mdash;</td></tr>
-<tr><td>LSSMF and N-body fragmentation</td><td>with the methods above</td><td>assembled from fragment gradients</td></tr>
+<tr><td>LSSMF fragmentation</td><td>with the methods above</td><td>assembled from fragment gradients</td></tr>
+<tr><td>SOF fragmentation <span class="tag planned">in development</span></td><td>with the correlated methods</td><td>&mdash;</td></tr>
 </tbody></table></div>
 <h2>Abbreviations</h2>
-<p>MP<i>n</i>: <i>n</i>th-order M&oslash;ller&ndash;Plesset perturbation theory; CCD, CCSD: coupled-cluster doubles, singles and doubles; (T): perturbative triples; LCCD: linearized CCD; O-: orbital-optimized; FNO: frozen natural orbitals; QDPT2: second-order quasidegenerate perturbation theory; DLPNO: domain-based local pair natural orbitals; F12: explicitly correlated; EOM: equation of motion; CIS: configuration interaction singles; TDA: Tamm&ndash;Dancoff approximation; TD-DFT: time-dependent density functional theory; CASSCF: complete active space self-consistent field; CASPT2: complete active space second-order perturbation theory; FCI: full configuration interaction; LSSMF: linear-scaling systematic molecular fragmentation.</p>
+<p>MP<i>n</i>: <i>n</i>th-order M&oslash;ller&ndash;Plesset perturbation theory; CCD, CCSD: coupled-cluster doubles, singles and doubles; (T): perturbative triples; LCCD: linearized CCD; O-: orbital-optimized; FNO: frozen natural orbitals; QDPT2: second-order quasidegenerate perturbation theory; DLPNO: domain-based local pair natural orbitals; F12: explicitly correlated; EOM: equation of motion; CIS: configuration interaction singles; TDA: Tamm&ndash;Dancoff approximation; TD-DFT: time-dependent density functional theory; CASSCF: complete active space self-consistent field; CASPT2: complete active space second-order perturbation theory; FCI: full configuration interaction; LSSMF: linear-scaling systematic molecular fragmentation; SOF: systematic orbital fragmentation; ECP: effective core potential.</p>
+<h2>In development</h2>
+<p>Explicitly correlated (F12) methods, systematic orbital fragmentation (SOF) and effective core potentials (ECPs) for heavy elements are under development.</p>
 <h2>Validation</h2>
 <p>Each method chapter of the user manual documents its options and tests. Local methods with all thresholds switched off reproduce the corresponding canonical density-fitted results, and analytic gradients are checked against finite differences of the energy.</p>
 </div></div></main>
