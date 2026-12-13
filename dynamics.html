@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MacroQC-X: a next-generation electronic structure theory platform.">
+<meta name="description" content="MacroQC-X: an electronic structure program for high-accuracy computations and large-scale chemical applications.">
 <title>Molecular Dynamics | MacroQC-X</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -11,18 +11,29 @@
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav id="main-nav"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="features.html">Features</a><a class="" href="methods.html">Methods</a><a class="active" href="dynamics.html">Molecular Dynamics</a><a class="" href="publications.html">Publications</a><a class="" href="documentation.html">Documentation</a><a class="" href="download.html">Download</a><a class="" href="contact.html">Contact</a></nav>
 </div></header>
-<section class="page-hero"><div class="wrap"><div class="eyebrow">Molecular Dynamics</div><h1>Molecular simulation</h1><p class="lead">From electronic structure to molecular motion.</p></div></section>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Molecular Dynamics</div><h1>Ab initio molecular dynamics</h1><p class="lead">Nuclei propagated on the Born&ndash;Oppenheimer surface of the chosen electronic structure method.</p></div></section>
 <main class="content"><div class="wrap"><div class="prose">
-<p>Molecular dynamics is an important direction for MacroQC-X. The goal is to connect reliable electronic energies and gradients with trajectory-based simulations, while retaining access to high-level electronic structure treatments where computationally feasible.</p>
-<h2>Ab initio molecular dynamics</h2>
-<p>The project direction includes AIMD workflows using electronic-structure-derived forces. The supported integrators, thermostats, ensembles, restart formats, and gradient levels will be specified as the implementation matures.</p>
-<h2>Future free-energy workflows</h2>
-<p>Free-energy methods such as thermodynamic integration (TI), free-energy perturbation (FEP), and MBAR are potential future directions. They should be presented as planned capabilities until implemented, tested, and documented.</p>
-<div class="callout"><strong>Scientific scope note.</strong> Simulation length, sampling quality, statistical uncertainty, and force accuracy must be evaluated for each application. A software feature alone does not guarantee converged physical observables.</div>
+<p>In classical molecular dynamics the potential energy surface comes from a force field. The AIMD module of MacroQC-X instead propagates the nuclei on the Born&ndash;Oppenheimer surface of whichever electronic structure method the input asks for, so every step of a trajectory costs one analytic energy gradient at that level of theory.</p>
+<h2>Ensembles and integration</h2>
+<ul>
+<li><strong>NVE</strong>, <strong>NVT</strong> and <strong>NPT</strong> ensembles; NPT is that of a cluster in a spherical container, with the pressure from the virial and a choice of barostats.</li>
+<li>Velocity Verlet propagation with a symmetric thermostat splitting.</li>
+<li>Thermostats: canonical sampling through velocity rescaling (CSVR, default), Nos&eacute;&ndash;Hoover chains, massive Nos&eacute;&ndash;Hoover, Langevin, Andersen, and others.</li>
+<li>The conserved quantity, including the energy exchanged with the bath in NVT, is reported at every step, so that the quality of the integration can be judged.</li>
+</ul>
+<h2>Efficiency and flexibility</h2>
+<ul>
+<li><strong>Rigid bonds</strong> through bond constraints.</li>
+<li><strong>Wavefunction extrapolation</strong> between steps to reduce the cost of each SCF.</li>
+<li><strong>Multilayer AIMD</strong>: the atoms are divided into layers with their own charge, multiplicity and level of theory, so that a reactive centre can be propagated on a coupled-cluster surface and its surroundings on a DFT or semi-empirical one.</li>
+<li><strong>Fragment-based gradients</strong> (LSSMF) for large systems.</li>
+<li><strong>Restart files</strong> that continue a run exactly where it stopped.</li>
+</ul>
+<p class="notice">Simulation length, sampling and force accuracy must be judged for each application: a converged trajectory average needs both an adequate level of theory and adequate sampling.</p>
 </div></div></main>
 <footer class="site-footer"><div class="wrap footer-inner">
-<div><strong>MacroQC-X</strong><p>Electronic structure theory and molecular simulation.</p></div>
-<div><p>Independent software development</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
+<div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div>
+<div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
 </div></footer>
 <script src="assets/site.js"></script>
 </body></html>

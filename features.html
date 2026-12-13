@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MacroQC-X: a next-generation electronic structure theory platform.">
+<meta name="description" content="MacroQC-X: an electronic structure program for high-accuracy computations and large-scale chemical applications.">
 <title>Features | MacroQC-X</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -11,19 +11,27 @@
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav id="main-nav"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="active" href="features.html">Features</a><a class="" href="methods.html">Methods</a><a class="" href="dynamics.html">Molecular Dynamics</a><a class="" href="publications.html">Publications</a><a class="" href="documentation.html">Documentation</a><a class="" href="download.html">Download</a><a class="" href="contact.html">Contact</a></nav>
 </div></header>
-<section class="page-hero"><div class="wrap"><div class="eyebrow">Features</div><h1>Platform overview</h1><p class="lead">A framework for advanced computational chemistry.</p></div></section>
-<main class="content"><div class="wrap"><div class="grid">
-<div class="card"><div class="kicker">Electronic structure</div><h3>Correlated wavefunction methods</h3><p>Infrastructure for high-level treatments of electronic correlation, with method availability documented by release.</p></div>
-<div class="card"><div class="kicker">Multilevel approaches</div><h3>Flexible region definitions</h3><p>Support for atom-based computational regions and layered theoretical descriptions, subject to implementation and validation.</p></div>
-<div class="card"><div class="kicker">Excited states</div><h3>Excitation-energy methods</h3><p>Development direction includes equation-of-motion approaches and related excited-state treatments.</p></div>
-<div class="card"><div class="kicker">Molecular dynamics</div><h3>Electronic-structure-driven dynamics</h3><p>Connecting electronic structure calculations and gradients with molecular trajectories.</p></div>
-<div class="card"><div class="kicker">Performance</div><h3>Scientific computing</h3><p>Designed for demanding CPU workloads, with attention to memory use, parallel execution, and reproducibility.</p></div>
-<div class="card"><div class="kicker">Extensibility</div><h3>Research-oriented architecture</h3><p>A modular codebase intended to support new methods and workflows as the project develops.</p></div>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Features</div><h1>Program overview</h1><p class="lead">What MacroQC-X computes, as documented in the current user manual.</p></div></section>
+<main class="content"><div class="wrap">
+<div class="grid">
+<div class="card"><div class="kicker">Correlated methods</div><h3>Perturbation and coupled-cluster theory</h3><p>MP2, MP2.5, MP3, LCCD, CCD, CCSD, CCSD(T) and CCSD(T)<sub>&Lambda;</sub>, orbital-optimized OMP2, OMP2.5, OMP3, OLCCD, OCCD and OCCD(T), frozen natural orbital (FNO) variants, and second-order quasidegenerate perturbation theory (QDPT2).</p></div>
+<div class="card"><div class="kicker">Analytic gradients</div><h3>Geometries and properties</h3><p>Analytic energy gradients for SCF, MP2, MP2.5, MP3, CCD, LCCD, CCSD, CCSD(T) and the orbital-optimized methods (RHF and UHF), with ionization potentials from the extended Koopmans&rsquo; theorem and one-electron properties.</p></div>
+<div class="card"><div class="kicker">Local correlation</div><h3>DLPNO methods</h3><p>Domain-based local pair natural orbital MP2, CCSD and CCSD(T) with RHF, UHF and quasi-restricted references, with the effect of every truncation reported as a separate correction.</p></div>
+<div class="card"><div class="kicker">Fragmentation</div><h3>LSSMF and N-body</h3><p>Linear-scaling systematic molecular fragmentation (LSSMF) and generalized N-body fragmentation, for energies and assembled gradients; fragments run in the same job, in parallel, or as separate jobs (sow and reap).</p></div>
+<div class="card"><div class="kicker">Excited states</div><h3>EOM-CC, CIS and TD-DFT</h3><p>Equation-of-motion EOM-CCSD, EOM-CCD and EOM-OCCD, configuration interaction singles (CIS), and the Tamm&ndash;Dancoff approximation (TDA) and time-dependent density functional theory (TD-DFT), also in a continuum solvent.</p></div>
+<div class="card"><div class="kicker">Multireference</div><h3>CASSCF and CASPT2</h3><p>Complete active space SCF (single state or state-averaged) with a second-order algorithm, complete active space perturbation theory (CASPT2), CAS-CI and full CI.</p></div>
+<div class="card"><div class="kicker">Explicit correlation</div><h3>F12 methods</h3><p>DF-MP2-F12 in the 3*A, 3C and 3*C approximations, DLPNO-MP2-F12, and DLPNO-CCSD(T)-F12a/F12b for closed-shell molecules.</p></div>
+<div class="card"><div class="kicker">Density functional theory</div><h3>Kohn&ndash;Sham DFT</h3><p>RKS and UKS with local, gradient-corrected, meta-GGA, hybrid, range-separated and double-hybrid functionals, empirical dispersion corrections, and the chain-of-spheres exchange (COSX).</p></div>
+<div class="card"><div class="kicker">Solvation</div><h3>Continuum solvent models</h3><p>COSMO, C-PCM, IEF-PCM, SMD, CMIRS, COSMO-RS, generalized Born and SM12, and VASPsol.</p></div>
+<div class="card"><div class="kicker">Potential energy surfaces</div><h3>Optimization and reaction paths</h3><p>Minima and transition states, relaxed scans, the freezing string, growing string and single-ended growing string methods, the nudged elastic band, intrinsic reaction coordinates (IRC), and vibrational frequencies.</p></div>
+<div class="card"><div class="kicker">Molecular dynamics</div><h3>Ab initio molecular dynamics</h3><p>NVE, NVT and NPT ensembles, six thermostats, rigid bonds, wavefunction extrapolation, multilayer dynamics, and restartable trajectories.</p></div>
+<div class="card"><div class="kicker">Performance</div><h3>Parallel computing</h3><p>OpenMP parallelism within a node, MPI across nodes, and acceleration of selected stages on NVIDIA graphics processing units (GPUs) with CUDA.</p></div>
+<div class="card"><div class="kicker">Semi-empirical</div><h3>MNDO to PM7</h3><p>MNDO, AM1, PM3, PM6 and PM7, for example as low levels in multilayer computations.</p></div>
 </div>
-<p class="notice" style="margin-top:22px">This overview describes project directions, not a guarantee that every capability is available in a public release.</p></div></main>
+<p class="notice" style="margin-top:22px">The capabilities listed here are those of the development version described in the MacroQC-X user manual. Public release information will be given on the <a href="download.html">download page</a>.</p></div></main>
 <footer class="site-footer"><div class="wrap footer-inner">
-<div><strong>MacroQC-X</strong><p>Electronic structure theory and molecular simulation.</p></div>
-<div><p>Independent software development</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
+<div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div>
+<div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
 </div></footer>
 <script src="assets/site.js"></script>
 </body></html>

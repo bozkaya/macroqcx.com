@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MacroQC-X: a next-generation electronic structure theory platform.">
+<meta name="description" content="MacroQC-X: an electronic structure program for high-accuracy computations and large-scale chemical applications.">
 <title>MacroQC-X | Electronic Structure Theory</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -16,11 +16,11 @@
 </nav></div></header>
 <section class="hero"><div class="wrap hero-inner">
 <div>
-<div class="eyebrow">Next-generation electronic structure theory</div>
-<h1>Beyond conventional electronic structure theory.</h1>
-<p class="lead">An independently developed platform for advanced electronic structure methods and molecular simulation — designed to connect methodological innovation with demanding molecular applications.</p>
-<div class="hero-actions"><a class="button" href="features.html">Explore the platform&nbsp; →</a><a class="button secondary" href="methods.html">Discover the methods</a></div>
-<div style="margin-top:26px"><span class="tag">Electronic correlation</span><span class="tag">Multilevel methods</span><span class="tag">Molecular dynamics</span></div>
+<div class="eyebrow">Electronic structure theory</div>
+<h1>High-accuracy quantum chemistry for large molecules.</h1>
+<p class="lead">MacroQC-X is an electronic structure program for high-accuracy computations and large-scale chemical applications, written and maintained by a single developer, Prof. U&#287;ur Bozkaya (Hacettepe University).</p>
+<div class="hero-actions"><a class="button" href="features.html">Explore the program&nbsp; →</a><a class="button secondary" href="methods.html">Available methods</a></div>
+<div style="margin-top:26px"><span class="tag">Density fitting</span><span class="tag">Coupled cluster</span><span class="tag">Local correlation</span><span class="tag">Fragmentation</span><span class="tag">Molecular dynamics</span></div>
 </div>
 <div class="hero-visual" aria-label="Abstract electronic structure-inspired orbital visualization">
 <div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div><div class="core"></div>
@@ -30,23 +30,23 @@
 </div></section>
 <section class="section"><div class="wrap">
 <div class="grid two">
-<div><div class="eyebrow">The platform</div><h2>Advanced theory. Computationally demanding science.</h2>
-<p class="section-intro">MacroQC-X is being developed as an independent software platform for electronic structure theory and molecular simulation. Its design emphasizes methodological flexibility, reliable numerical implementation, and a coherent route from electronic structure calculations to molecular dynamics.</p>
+<div><div class="eyebrow">The program</div><h2>Density fitting throughout.</h2>
+<p class="section-intro">MacroQC-X does not use conventional four-index electron repulsion integrals: every method is built on the density-fitting (DF) approximation. The program offers a wide range of perturbation theory and coupled-cluster methods, together with their orbital-optimized variants, for energies and analytic gradients, and molecular fragmentation and local correlation methods that bring these levels of theory to biomolecules and polymers.</p>
 <a class="button secondary" href="about.html">About the project</a></div>
-<div class="card"><div class="kicker">Project statement</div><h3>A new generation, built on established foundations.</h3>
-<p>MacroQC-X is a next-generation electronic structure theory platform, independently developed from a new codebase while building upon the methodological foundations and computational concepts of the original MacroQC project.</p></div>
+<div class="card"><div class="kicker">Foundations</div><h3>Built on more than a decade of method development.</h3>
+<p>MacroQC-X is built on the Tensors library (developed since 2013), the DFOCC module of density-fitted perturbation and coupled-cluster theories (developed since 2013; an older version is part of Psi4), and the Molint framework for molecular integrals and their derivatives (2019&ndash;2021). It was designed anew from the MacroQC project and contains no code of that project other than that of U&#287;ur Bozkaya.</p></div>
 </div></div></section>
-<section class="section alt"><div class="wrap"><div class="eyebrow">Research directions</div><h2>Core capabilities</h2>
-<p class="section-intro">A flexible computational framework for correlated electronic structure methods, multilevel approaches, and molecular simulation.</p>
+<section class="section alt"><div class="wrap"><div class="eyebrow">Capabilities</div><h2>From small molecules to macromolecules</h2>
+<p class="section-intro">Canonical, local and fragment-based correlated methods share one code base, so a level of theory chosen for a small model can be carried to the full system.</p>
 <div class="grid">
-<div class="card"><div class="kicker">01 / Electronic structure</div><h3>Correlated methods</h3><p>Development and implementation of advanced approaches for treating electronic correlation.</p></div>
-<div class="card"><div class="kicker">02 / Multilevel theory</div><h3>Methodological flexibility</h3><p>Atom-based and fragment-oriented strategies for combining computational levels.</p></div>
-<div class="card"><div class="kicker">03 / Molecular simulation</div><h3>Dynamics and beyond</h3><p>Connecting electronic structure methods with molecular dynamics and future free-energy workflows.</p></div>
+<div class="card"><div class="kicker">01 / Correlated methods</div><h3>Perturbation and coupled-cluster theory</h3><p>MP2, MP2.5, MP3, CCD, CCSD and CCSD(T), their orbital-optimized variants (OMP2, OMP3, OCCD, ...), with RHF, UHF and ROHF references, and analytic gradients for most of them.</p></div>
+<div class="card"><div class="kicker">02 / Large systems</div><h3>Local correlation and fragmentation</h3><p>Domain-based local pair natural orbital (DLPNO) MP2, CCSD and CCSD(T) for closed- and open-shell molecules, and the linear-scaling systematic molecular fragmentation (LSSMF) and N-body approaches.</p></div>
+<div class="card"><div class="kicker">03 / Molecular simulation</div><h3>Ab initio molecular dynamics</h3><p>Born&ndash;Oppenheimer dynamics on the potential energy surface of any method with an analytic gradient: NVE, NVT and NPT ensembles, six thermostats, rigid bonds and multilayer dynamics.</p></div>
 </div></div></section>
-<section class="section"><div class="wrap"><div class="eyebrow">Development status</div><h2>Actively developed. Scientifically grounded.</h2>
-<p class="section-intro">The platform and its documentation will evolve together. Method availability, validated features, supported platforms, and release information will be reported as they are confirmed.</p>
-<div class="callout"><strong>Research software notice.</strong> MacroQC-X is under active development. Capabilities described on this site should not be interpreted as a statement that every feature is currently released or production-ready.</div>
+<section class="section"><div class="wrap"><div class="eyebrow">Development status</div><h2>Actively developed.</h2>
+<p class="section-intro">MacroQC-X is under active development. Its sole developer is Prof. U&#287;ur Bozkaya. A public release, versioned documentation and the software citation will be announced on this site.</p>
+<div class="callout"><strong>Access.</strong> There is no public download yet. For research collaborations or questions about access, please use the <a href="contact.html">contact page</a>.</div>
 </div></section>
-<footer class="site-footer"><div class="wrap footer-inner"><div><strong>MacroQC-X</strong><p>Electronic structure theory and molecular simulation.</p></div><div><p>Independent software development</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div><div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div></div></footer>
 <script src="assets/site.js"></script>
 </body></html>

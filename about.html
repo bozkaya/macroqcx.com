@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MacroQC-X: a next-generation electronic structure theory platform.">
+<meta name="description" content="MacroQC-X: an electronic structure program for high-accuracy computations and large-scale chemical applications.">
 <title>About | MacroQC-X</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -11,19 +11,27 @@
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav id="main-nav"><a class="" href="index.html">Home</a><a class="active" href="about.html">About</a><a class="" href="features.html">Features</a><a class="" href="methods.html">Methods</a><a class="" href="dynamics.html">Molecular Dynamics</a><a class="" href="publications.html">Publications</a><a class="" href="documentation.html">Documentation</a><a class="" href="download.html">Download</a><a class="" href="contact.html">Contact</a></nav>
 </div></header>
-<section class="page-hero"><div class="wrap"><div class="eyebrow">About</div><h1>An independent platform</h1><p class="lead">A new codebase, a continuing scientific vision.</p></div></section>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">About</div><h1>MacroQC-X</h1><p class="lead">Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div></section>
 <main class="content"><div class="wrap"><div class="prose">
-<p>MacroQC-X is an independently developed research software project focused on electronic structure theory and molecular simulation. It is being built from a new codebase while drawing on methodological foundations and computational concepts established in the original MacroQC project.</p>
-<h2>Development philosophy</h2>
-<p>The project aims to bring advanced electronic structure methods into a flexible computational framework. Particular attention is given to clear method interfaces, reliable numerical implementation, maintainable software architecture, and validation against appropriate reference data.</p>
-<h2>Scientific scope</h2>
-<p>The long-term direction includes correlated electronic structure methods, multilevel computational strategies, excited-state approaches, and molecular dynamics. The exact availability of individual methods will be reported in the documentation and release notes.</p>
-<h2>Project status</h2>
-<p>MacroQC-X is a separate development effort from the original MacroQC project. Historical scientific continuity does not imply that the two codebases share the same release cycle, contributors, or software distribution terms.</p>
+<p>MacroQC-X is an electronic structure theory program for high-accuracy computations and large-scale chemical applications. It is written and maintained by Prof. U&#287;ur Bozkaya at the Department of Chemistry, Hacettepe University, Ankara, Turkey.</p>
+<h2>Developer</h2>
+<p>MacroQC-X has a single developer: Prof. U&#287;ur Bozkaya designed the program and wrote its code, from the tensor and integral libraries to the correlated methods, the fragmentation and local correlation modules, molecular dynamics and solvation. Students and collaborators have contributed to the applications and assessments of the methods, as the co-authors of the <a href="publications.html">method papers</a> show.</p>
+<h2>Density fitting for every method</h2>
+<p>MacroQC-X avoids conventional four-index electron repulsion integrals (ERIs): all of its methods use the density-fitting (DF) technique. It offers a broad set of perturbation theory and coupled-cluster codes, together with their orbital-optimized variants, for energy and analytic gradient computations. Its molecular fragmentation module and its local correlation methods make high-accuracy quantum chemical methods applicable to large chemical systems such as biomolecules and polymers.</p>
+<h2>Origins</h2>
+<p>MacroQC-X originated from modules and libraries developed by U&#287;ur Bozkaya:</p>
+<ul>
+<li><strong>Tensors library</strong> (since 2013): the tensor operations on which all <em>ab initio</em> methods and the other libraries of the program are built.</li>
+<li><strong>DFOCC module</strong> (since 2013): density-fitted perturbation theory and coupled-cluster methods and their orbital-optimized variants. An older version of DFOCC is also available in the Psi4 program package.</li>
+<li><strong>Molint framework</strong> (2019&ndash;2021): molecular integrals and their first derivatives over contracted Gaussian functions for density-fitted methods.</li>
+</ul>
+<p>MacroQC-X was designed anew from the MacroQC project: it contains no code of that project other than that of U&#287;ur Bozkaya.</p>
+<h2>Validation</h2>
+<p>New methods are checked against the program&rsquo;s own references wherever possible: a local method with every threshold switched off must reproduce the corresponding canonical density-fitted method, and analytic gradients are tested against finite differences of the energy.</p>
 </div></div></main>
 <footer class="site-footer"><div class="wrap footer-inner">
-<div><strong>MacroQC-X</strong><p>Electronic structure theory and molecular simulation.</p></div>
-<div><p>Independent software development</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
+<div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div>
+<div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
 </div></footer>
 <script src="assets/site.js"></script>
 </body></html>

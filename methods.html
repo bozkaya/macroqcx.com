@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MacroQC-X: a next-generation electronic structure theory platform.">
+<meta name="description" content="MacroQC-X: an electronic structure program for high-accuracy computations and large-scale chemical applications.">
 <title>Methods | MacroQC-X</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -11,21 +11,39 @@
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav id="main-nav"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="features.html">Features</a><a class="active" href="methods.html">Methods</a><a class="" href="dynamics.html">Molecular Dynamics</a><a class="" href="publications.html">Publications</a><a class="" href="documentation.html">Documentation</a><a class="" href="download.html">Download</a><a class="" href="contact.html">Contact</a></nav>
 </div></header>
-<section class="page-hero"><div class="wrap"><div class="eyebrow">Methods</div><h1>Electronic structure theory</h1><p class="lead">Method development at the heart of the platform.</p></div></section>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Methods</div><h1>Electronic structure methods</h1><p class="lead">Energies and analytic gradients available in MacroQC-X.</p></div></section>
 <main class="content"><div class="wrap"><div class="prose">
-<p>MacroQC-X is being developed around advanced electronic structure methods. This page will serve as the authoritative reference for method formulations, supported options, numerical settings, and validation studies.</p>
-<div class="table-wrap"><table><thead><tr><th>Method / approach</th><th>Research context</th><th>Website status</th></tr></thead><tbody>
-<tr><td>LSSMF</td><td>Electronic correlation and analytical derivatives</td><td><span class="tag planned">Implementation status to be specified</span></td></tr>
-<tr><td>DLPNO-CCSD(T)</td><td>High-level correlated electronic structure</td><td><span class="tag planned">Implementation status to be specified</span></td></tr>
-<tr><td>Open-shell DLPNO-CCSD(T)</td><td>Open-shell correlated systems</td><td><span class="tag planned">Implementation status to be specified</span></td></tr>
-<tr><td>CIM-EOM-CCSD</td><td>Excited-state electronic structure</td><td><span class="tag planned">Implementation status to be specified</span></td></tr>
+<p>All correlated methods use the density-fitting approximation. The table lists the references for which energies and analytic gradients are available; for every gradient method, ionization potentials from the extended Koopmans&rsquo; theorem (EKT) can be computed as well. Any method with an analytic gradient can be used for geometry optimizations, reaction paths, frequencies and ab initio molecular dynamics.</p>
+<div class="table-wrap"><table><thead><tr><th>Method</th><th>Energy</th><th>Analytic gradient</th></tr></thead><tbody>
+<tr><td>SCF (Hartree&ndash;Fock)</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
+<tr><td>Kohn&ndash;Sham DFT</td><td>RKS, UKS</td><td>RKS, UKS</td></tr>
+<tr><td>MP2</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
+<tr><td>MP2.5, MP3</td><td>RHF, UHF</td><td>RHF, UHF</td></tr>
+<tr><td>CCD, LCCD, CCSD, CCSD(T)</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
+<tr><td>CCSD(T)<sub>&Lambda;</sub></td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
+<tr><td>OMP2, OMP2.5, OMP3, OLCCD, OCCD</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
+<tr><td>OCCD(T), OCCD(T)<sub>&Lambda;</sub></td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
+<tr><td>FNO-CCD, FNO-LCCD, FNO-CCSD, FNO-CCSD(T)</td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
+<tr><td>QDPT2</td><td>RHF, ROHF</td><td>&mdash;</td></tr>
+<tr><td>DLPNO-MP2</td><td>RHF, UHF</td><td>RHF, UHF</td></tr>
+<tr><td>DLPNO-CCSD, DLPNO-CCSD(T)</td><td>RHF, UHF</td><td>RHF</td></tr>
+<tr><td>MP2-F12</td><td>RHF</td><td>RHF</td></tr>
+<tr><td>DLPNO-MP2-F12, DLPNO-CCSD(T)-F12</td><td>RHF</td><td>&mdash;</td></tr>
+<tr><td>EOM-CCSD, EOM-CCD, EOM-OCCD</td><td>RHF, UHF</td><td>&mdash;</td></tr>
+<tr><td>CIS, TDA, TD-DFT</td><td>RHF/RKS, UHF/UKS</td><td>&mdash;</td></tr>
+<tr><td>CASSCF, CASPT2</td><td>RHF or ROHF orbitals</td><td>&mdash;</td></tr>
+<tr><td>CAS-CI, FCI</td><td>UHF, ROHF</td><td>&mdash;</td></tr>
+<tr><td>MNDO, AM1, PM3, PM6, PM7</td><td>&#10003;</td><td>&mdash;</td></tr>
+<tr><td>LSSMF and N-body fragmentation</td><td>with the methods above</td><td>assembled from fragment gradients</td></tr>
 </tbody></table></div>
-<h2>Validation and reproducibility</h2>
-<p>Method pages should include the theoretical references, supported approximations, convergence criteria, known limitations, and benchmark results. Performance claims should be accompanied by reproducible test conditions.</p>
+<h2>Abbreviations</h2>
+<p>MP<i>n</i>: <i>n</i>th-order M&oslash;ller&ndash;Plesset perturbation theory; CCD, CCSD: coupled-cluster doubles, singles and doubles; (T): perturbative triples; LCCD: linearized CCD; O-: orbital-optimized; FNO: frozen natural orbitals; QDPT2: second-order quasidegenerate perturbation theory; DLPNO: domain-based local pair natural orbitals; F12: explicitly correlated; EOM: equation of motion; CIS: configuration interaction singles; TDA: Tamm&ndash;Dancoff approximation; TD-DFT: time-dependent density functional theory; CASSCF: complete active space self-consistent field; CASPT2: complete active space second-order perturbation theory; FCI: full configuration interaction; LSSMF: linear-scaling systematic molecular fragmentation.</p>
+<h2>Validation</h2>
+<p>Each method chapter of the user manual documents its options and tests. Local methods with all thresholds switched off reproduce the corresponding canonical density-fitted results, and analytic gradients are checked against finite differences of the energy.</p>
 </div></div></main>
 <footer class="site-footer"><div class="wrap footer-inner">
-<div><strong>MacroQC-X</strong><p>Electronic structure theory and molecular simulation.</p></div>
-<div><p>Independent software development</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
+<div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div>
+<div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
 </div></footer>
 <script src="assets/site.js"></script>
 </body></html>
