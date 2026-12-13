@@ -11,39 +11,26 @@
 <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav id="main-nav"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="features.html">Features</a><a class="active" href="methods.html">Methods</a><a class="" href="dynamics.html">Molecular Dynamics</a><a class="" href="publications.html">Publications</a><a class="" href="documentation.html">Documentation</a><a class="" href="download.html">Download</a><a class="" href="contact.html">Contact</a></nav>
 </div></header>
-<section class="page-hero"><div class="wrap"><div class="eyebrow">Methods</div><h1>Electronic structure methods</h1><p class="lead">Energies and analytic gradients available in MacroQC-X.</p></div></section>
-<main class="content"><div class="wrap"><div class="prose">
-<p>All correlated methods use the density-fitting approximation. The table lists the references for which energies and analytic gradients are available; for every gradient method, ionization potentials from the extended Koopmans&rsquo; theorem (EKT) can be computed as well. Any method with an analytic gradient can be used for geometry optimizations, reaction paths, frequencies and ab initio molecular dynamics.</p>
-<div class="table-wrap"><table><thead><tr><th>Method</th><th>Energy</th><th>Analytic gradient</th></tr></thead><tbody>
-<tr><td>SCF (Hartree&ndash;Fock)</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
-<tr><td>Kohn&ndash;Sham DFT</td><td>RKS, UKS</td><td>RKS, UKS</td></tr>
-<tr><td>MP2</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
-<tr><td>MP2.5, MP3</td><td>RHF, UHF</td><td>RHF, UHF</td></tr>
-<tr><td>CCD, LCCD, CCSD, CCSD(T)</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
-<tr><td>CCSD(T)<sub>&Lambda;</sub></td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
-<tr><td>OMP2, OMP2.5, OMP3, OLCCD, OCCD</td><td>RHF, UHF, ROHF</td><td>RHF, UHF</td></tr>
-<tr><td>OCCD(T), OCCD(T)<sub>&Lambda;</sub></td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
-<tr><td>FNO-CCD, FNO-LCCD, FNO-CCSD, FNO-CCSD(T)</td><td>RHF, UHF, ROHF</td><td>&mdash;</td></tr>
-<tr><td>QDPT2</td><td>RHF, ROHF</td><td>&mdash;</td></tr>
-<tr><td>DLPNO-MP2</td><td>RHF, UHF</td><td>RHF, UHF</td></tr>
-<tr><td>DLPNO-CCSD, DLPNO-CCSD(T)</td><td>RHF, UHF</td><td>RHF</td></tr>
-<tr><td>MP2-F12 <span class="tag planned">in development</span></td><td>RHF</td><td>RHF</td></tr>
-<tr><td>DLPNO-MP2-F12, DLPNO-CCSD(T)-F12 <span class="tag planned">in development</span></td><td>RHF</td><td>&mdash;</td></tr>
-<tr><td>EOM-CCSD, EOM-CCD, EOM-OCCD</td><td>RHF, UHF</td><td>&mdash;</td></tr>
-<tr><td>CIS, TDA, TD-DFT</td><td>RHF/RKS, UHF/UKS</td><td>&mdash;</td></tr>
-<tr><td>CASSCF, CASPT2</td><td>RHF or ROHF orbitals</td><td>&mdash;</td></tr>
-<tr><td>CAS-CI, FCI</td><td>UHF, ROHF</td><td>&mdash;</td></tr>
-<tr><td>MNDO, AM1, PM3, PM6, PM7</td><td>&#10003;</td><td>&mdash;</td></tr>
-<tr><td>LSSMF fragmentation</td><td>with the methods above</td><td>assembled from fragment gradients</td></tr>
-<tr><td>SOF fragmentation <span class="tag planned">in development</span></td><td>with the correlated methods</td><td>&mdash;</td></tr>
-</tbody></table></div>
-<h2>Abbreviations</h2>
-<p>MP<i>n</i>: <i>n</i>th-order M&oslash;ller&ndash;Plesset perturbation theory; CCD, CCSD: coupled-cluster doubles, singles and doubles; (T): perturbative triples; LCCD: linearized CCD; O-: orbital-optimized; FNO: frozen natural orbitals; QDPT2: second-order quasidegenerate perturbation theory; DLPNO: domain-based local pair natural orbitals; F12: explicitly correlated; EOM: equation of motion; CIS: configuration interaction singles; TDA: Tamm&ndash;Dancoff approximation; TD-DFT: time-dependent density functional theory; CASSCF: complete active space self-consistent field; CASPT2: complete active space second-order perturbation theory; FCI: full configuration interaction; LSSMF: linear-scaling systematic molecular fragmentation; SOF: systematic orbital fragmentation; ECP: effective core potential.</p>
-<h2>In development</h2>
-<p>Explicitly correlated (F12) methods, systematic orbital fragmentation (SOF) and effective core potentials (ECPs) for heavy elements are under development.</p>
-<h2>Validation</h2>
-<p>Each method chapter of the user manual documents its options and tests. Local methods with all thresholds switched off reproduce the corresponding canonical density-fitted results, and analytic gradients are checked against finite differences of the energy.</p>
-</div></div></main>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Methods</div><h1>Electronic structure methods</h1><p class="lead">The method groups of MacroQC-X.</p></div></section>
+<main class="content"><div class="wrap">
+<p class="section-intro">All correlated methods use the density-fitting (DF) approximation. Every method with an analytic gradient can drive geometry optimizations, reaction paths, frequencies and molecular dynamics. Options, input examples and tests of each group are given in the user manual.</p>
+<div class="grid">
+<div class="card"><div class="kicker">Wavefunction theory</div><h3>MP and CC methods</h3><p>Hartree&ndash;Fock (RHF, UHF, ROHF), M&oslash;ller&ndash;Plesset perturbation theory (MP2, MP2.5, MP3) and coupled-cluster methods (LCCD, CCD, CCSD, CCSD(T), CCSD(T)<sub>&Lambda;</sub>), with frozen natural orbital (FNO) variants. Analytic gradients for RHF and UHF references, and ionization potentials from the extended Koopmans&rsquo; theorem (EKT).</p></div>
+<div class="card"><div class="kicker">Wavefunction theory</div><h3>Orbital-optimized methods</h3><p>OMP2, OMP2.5, OMP3, OLCCD and OCCD, with the OCCD(T) and OCCD(T)<sub>&Lambda;</sub> triples corrections: the orbitals are optimized together with the amplitudes, which cures the instabilities of the reference in radicals, bond breaking and symmetry-broken systems. Energies and analytic gradients.</p></div>
+<div class="card"><div class="kicker">Local correlation</div><h3>DLPNO methods</h3><p>Domain-based local pair natural orbital DLPNO-MP2, DLPNO-CCSD and DLPNO-CCSD(T), with semicanonical or iterative triples, for closed-shell (RHF) and open-shell (UHF, quasi-restricted) references, and analytic gradients. The effect of every truncation is reported as a separate correction, and with all thresholds switched off the methods reproduce their canonical counterparts.</p></div>
+<div class="card"><div class="kicker">Explicit correlation</div><h3>F12 methods <span class="tag planned">in development</span></h3><p>Explicitly correlated DF-MP2-F12, DLPNO-MP2-F12 and DLPNO-CCSD(T)-F12, which remove most of the basis-set incompleteness error of the correlation energy.</p></div>
+<div class="card"><div class="kicker">Large systems</div><h3>Fragmentation approaches</h3><p>Linear-scaling systematic molecular fragmentation (LSSMF) brings coupled-cluster methods to macromolecules, for energies and gradients; fragments run in one job, in parallel, or as separate jobs. Systematic orbital fragmentation (SOF), which keeps a single Hartree&ndash;Fock computation for the whole molecule and fragments only the correlation energy, is in development.</p></div>
+<div class="card"><div class="kicker">Density functional theory</div><h3>DFT</h3><p>Kohn&ndash;Sham DFT (RKS, UKS) with local, gradient-corrected, meta-GGA, hybrid, range-separated and double-hybrid functionals, VV10 nonlocal correlation, D2 and D3 dispersion corrections, and the chain-of-spheres exchange (COSX). Energies and analytic gradients for every functional.</p></div>
+<div class="card"><div class="kicker">Excited states</div><h3>EOM-CC, CIS and TD-DFT</h3><p>Equation-of-motion coupled-cluster EOM-CCSD, EOM-CCD and EOM-OCCD, configuration interaction singles (CIS), and the Tamm&ndash;Dancoff approximation (TDA) and time-dependent DFT (TD-DFT), also in a continuum solvent.</p></div>
+<div class="card"><div class="kicker">Multireference suite</div><h3>MR methods</h3><p>Complete active space SCF (CASSCF, single state or state-averaged) with a second-order algorithm, CASPT2, CAS-CI and full CI, second-order quasidegenerate perturbation theory (QDPT2), internally contracted and Mukherjee-type state-specific multireference coupled cluster (ic-MRCC, Mk-MRCCSD(T)), and general-order coupled cluster CC(<i>n</i>).</p></div>
+<div class="card"><div class="kicker">Machine learning suite</div><h3>ML methods</h3><p>Molecular-orbital-based machine learning (MOB-ML) for correlation energies, and machine-learned interatomic potentials (MACE, NequIP, AIMNet2, ANI, HDNNP, SchNet, sGDML, So3krates, SpookyNet, ViSNet) that act as a method of their own: energies and gradients for optimizations, frequencies and molecular dynamics.</p></div>
+<div class="card"><div class="kicker">Solvation suite</div><h3>Continuum solvation</h3><p>COSMO, C-PCM, IEF-PCM, SMD, CMIRS, COSMO-RS, generalized Born and SM12, and VASPsol, on a common cavity, for ground and excited states.</p></div>
+<div class="card"><div class="kicker">Molecular simulation</div><h3>AIMD</h3><p>Ab initio molecular dynamics on the surface of any method with an analytic gradient: NVE, NVT and NPT ensembles, six thermostats, rigid bonds, wavefunction extrapolation, multilayer dynamics and restartable trajectories. See <a href="dynamics.html">Molecular Dynamics</a>.</p></div>
+<div class="card"><div class="kicker">Potential energy surfaces</div><h3>Optimization and reaction paths</h3><p>Minima and transition states, relaxed scans, freezing string, growing string and single-ended growing string methods, nudged elastic band, intrinsic reaction coordinates (IRC), harmonic frequencies, and anharmonic IR spectra.</p></div>
+<div class="card"><div class="kicker">Semi-empirical</div><h3>MNDO to PM7</h3><p>MNDO, AM1, PM3, PM6 and PM7, for example for the outer layers of multilayer computations.</p></div>
+<div class="card"><div class="kicker">Heavy elements</div><h3>Effective core potentials <span class="tag planned">in development</span></h3><p>Effective core potentials (ECPs) for heavy elements.</p></div>
+</div>
+</div></main>
 <footer class="site-footer"><div class="wrap footer-inner">
 <div><strong>MacroQC-X</strong><p>Electronic structure theory for high-accuracy computations and large-scale chemical applications.</p></div>
 <div><p>Developed by U&#287;ur Bozkaya &middot; Department of Chemistry, Hacettepe University, Ankara</p><p><a href="contact.html">Contact</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a></p></div>
