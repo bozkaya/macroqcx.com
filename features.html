@@ -14,7 +14,7 @@
 <section class="page-hero"><div class="wrap"><div class="eyebrow">Features</div><h1>What MacroQC-X offers</h1><p class="lead">Method groups and the computational platform behind them.</p></div></section>
 <main class="content"><div class="wrap">
 <h2>Methods</h2>
-<p class="section-intro">All correlated methods use the density-fitting (DF) approximation. Every method with an analytic gradient can drive geometry optimizations, reaction paths, frequencies and molecular dynamics. Options, input examples and tests of each group are given in the user manual.</p>
+<p class="section-intro">Density fitting (DF) is the default treatment of the electron repulsion integrals. Every method with an analytic gradient can drive geometry optimizations, reaction paths, frequencies and molecular dynamics. Options, input examples and tests of each group are given in the user manual.</p>
 <div class="grid">
 <div class="card"><div class="kicker">Local correlation</div><h3>DLPNO methods</h3><p>Domain-based local pair natural orbital DLPNO-MP2, DLPNO-CCSD and DLPNO-CCSD(T), with semicanonical or iterative triples, for closed-shell (RHF) and open-shell (UHF, quasi-restricted) references, and analytic gradients. The effect of every truncation is reported as a separate correction, and with all thresholds switched off the methods reproduce their canonical counterparts. Energies and gradients can run on NVIDIA GPUs.</p></div>
 <div class="card"><div class="kicker">Large systems</div><h3>Fragmentation approaches</h3><p>Linear-scaling systematic molecular fragmentation (LSSMF) brings coupled-cluster methods to macromolecules, for energies and gradients; fragments run in one job, in parallel, or as separate jobs. Systematic orbital fragmentation (SOF), which keeps a single Hartree&ndash;Fock computation for the whole molecule and fragments only the correlation energy, is in development.</p></div>
@@ -33,7 +33,7 @@
 </div>
 <h2 style="margin-top:48px">Platform</h2>
 <div class="grid">
-<div class="card"><div class="kicker">Density fitting</div><h3>No four-index integrals</h3><p>Every method uses the density-fitting approximation instead of conventional four-index electron repulsion integrals, which keeps memory and disk use low for large molecules.</p></div>
+<div class="card"><div class="kicker">Integrals</div><h3>DF, CD and four-index integrals</h3><p>Electron repulsion integrals with density fitting (the default, which keeps memory and disk use low for large molecules), Cholesky decomposition, or as conventional four-index integrals, in memory or integral-direct.</p></div>
 <div class="card"><div class="kicker">Parallel computing</div><h3>OpenMP and MPI</h3><p>Shared-memory parallelism with OpenMP within a node, and MPI across nodes, for example to distribute the fragments of a fragmentation computation.</p></div>
 <div class="card"><div class="kicker">GPU codes</div><h3>NVIDIA GPUs with CUDA</h3><p>The Coulomb and exchange builds of the SCF, DLPNO-CCSD(T) energies, and coupled-cluster gradients run on graphics processing units (GPUs); each stage can be switched to the GPU on its own.</p></div>
 <div class="card"><div class="kicker">Core libraries</div><h3>Tensors and Molint</h3><p>The Tensors library for tensor operations and the Molint framework for molecular integrals and their derivatives, on which all methods are built.</p></div>
